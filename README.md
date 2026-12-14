@@ -1,5 +1,8 @@
 # oa-author-audit
 
+**Status:** v0.1, experimental. Source-available under PolyForm Noncommercial
+1.0.0; not OSI open source.
+
 An **ORCID-first audit policy** for pairs of OpenAlex author profiles.
 
 This is not a new disambiguation model and not a leaderboard entry. It is a small,
@@ -120,13 +123,19 @@ safely split them without introducing false merges.
 
 This is an audit layer, not a new disambiguation algorithm. Useful prior work:
 
-- OpenAlex author disambiguation documentation (ORCID → vector → name rules).
-- S2AND (Allen AI): author-name disambiguation benchmark and production model.
-- WhoIsWho (THUDM, KDD 2023): web-scale name disambiguation benchmark.
-- ANDez (SoftwareX 2024): a small scikit-learn-based disambiguation package.
-- She et al. 2026 (arXiv:2604.03776): Chinese-name disambiguation at scale.
-- Zhao & Chen 2025 (arXiv:2502.11610) and Porter 2026
-  (arXiv:2610.40745): evaluations of OpenAlex author attribution.
+- [OpenAlex author disambiguation documentation](https://help.openalex.org/data/authors/disambiguation/)
+  (ORCID → vector → name rules).
+- [S2AND](https://github.com/allenai/S2AND) (Allen AI): author-name
+  disambiguation benchmark and production model.
+- [WhoIsWho](https://github.com/THUDM/WhoIsWho) (THUDM, KDD 2023): web-scale name
+  disambiguation benchmark.
+- [ANDez](https://github.com/TEEDLab/ANDez) (SoftwareX 2024): a small
+  scikit-learn-based disambiguation package.
+- [She et al. 2026](https://arxiv.org/abs/2604.03776): Chinese-name
+  disambiguation at scale.
+- [Zhao & Chen 2025](https://arxiv.org/abs/2502.11610) and
+  [Porter 2026](https://arxiv.org/abs/2610.40745): evaluations of OpenAlex
+  author attribution.
 
 The contribution here is the **audit contract** — explicit actions, evidence,
 review-first behavior, and a reproducible public case format — not a claim of
