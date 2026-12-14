@@ -134,11 +134,13 @@ better F1.
 
 ## License
 
-**Pending final decision before public release.** The repository is currently a
-private preview and is not licensed for redistribution.
+**Code:** [PolyForm Noncommercial License 1.0.0](LICENSE). Noncommercial use
+only; commercial use requires a separate license from the licensor. This is
+source-available, **not** OSI open source.
 
-The two candidate positions are documented in
-[`LICENSE-DECISION.md`](LICENSE-DECISION.md): a permissive license
-(Apache-2.0 + CC-BY-4.0) or a noncommercial source-available license
-(PolyForm Noncommercial + CC-BY-NC-4.0). Do not publish this repository until
-that choice is made.
+**Data:** [Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0)](LICENSE-DATA). The case data may be shared and adapted for
+noncommercial purposes with attribution.
+
+The decision record, including the rejected permissive option, is in
+[`LICENSE-DECISION.md`](LICENSE-DECISION.md).

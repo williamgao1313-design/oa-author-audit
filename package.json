@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "ORCID-first audit policy for OpenAlex author profile pairs",
-  "license": "UNLICENSED",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "engines": {
     "node": ">=22"
   },

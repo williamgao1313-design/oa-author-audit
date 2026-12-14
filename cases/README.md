@@ -12,6 +12,9 @@ The pairs were derived from public OpenAlex author profiles and ORCID iDs
 sample. Names, institutions, ORCID iDs, and OpenAlex profile IDs are public
 metadata. There are **no emails** and **no employer data** in this directory.
 
+The case data is licensed under **CC BY-NC 4.0**; see
+[`../LICENSE-DATA`](../LICENSE-DATA).
+
 ## Labeled set (75)
 
 | stratum | n | label | meaning |

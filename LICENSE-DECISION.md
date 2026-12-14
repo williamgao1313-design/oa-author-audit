@@ -1,7 +1,10 @@
-# License decision (blocking public release)
+# License decision
 
-The repository is a **private preview** until this decision is made. It is not
-licensed for redistribution yet.
+> **Decision (2026-12-14): Option B — PolyForm Noncommercial 1.0.0 for code,
+> CC BY-NC 4.0 for data.** The repository is public under that license. The
+> options below are kept as the decision record.
+
+The repository was a private preview until this decision was made.
 
 ## Option A — permissive open source
 
@@ -31,9 +34,9 @@ commercial use will confuse users and reviewers.
 
 ## Before switching to public
 
-- [ ] choose A or B;
-- [ ] add the actual `LICENSE` file(s);
-- [ ] update `package.json` and the README license section;
-- [ ] scan the final tree for employer names, emails, and private data;
-- [ ] confirm the case data can be redistributed under the chosen data license;
-- [ ] switch the GitHub repository to public only after the above.
+- [x] choose Option B;
+- [x] add the actual `LICENSE` and `LICENSE-DATA` files;
+- [x] update `package.json` and the README license section;
+- [x] scan the final tree for employer names, emails, and private data;
+- [x] confirm the case data can be redistributed under CC BY-NC 4.0;
+- [x] final review completed; switch the GitHub repository to public.
