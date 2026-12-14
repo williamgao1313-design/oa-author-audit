@@ -1,0 +1,752 @@
+[
+  {
+    "pair_id": "H076",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Wei Wang",
+    "a": {
+      "openalex_id": "A5100391957",
+      "name": "Wei Wang",
+      "orcid": "0000-0002-4002-2648",
+      "institution": "Henan University"
+    },
+    "b": {
+      "openalex_id": "A5115600580",
+      "name": "Wei Wang",
+      "orcid": "0000-0001-5345-1217",
+      "institution": "Henan University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.0131,
+      "aWorks": 96,
+      "bWorks": 5,
+      "aField": "Agricultural and Biological Sciences",
+      "bField": "Social Sciences"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H077",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Li Zhang",
+    "a": {
+      "openalex_id": "A5100425725",
+      "name": "Li Zhang",
+      "orcid": "0000-0003-2104-0194",
+      "institution": "University of Pittsburgh"
+    },
+    "b": {
+      "openalex_id": "A5015380093",
+      "name": "Li Zhang",
+      "orcid": "0000-0003-0375-1793",
+      "institution": "University of Pittsburgh"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 120,
+      "bWorks": 11,
+      "aField": "Computer Science",
+      "bField": "Medicine"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H078",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Yan Li",
+    "a": {
+      "openalex_id": "A5100380252",
+      "name": "Yan Li",
+      "orcid": "0000-0001-6155-0389",
+      "institution": "Mount Sinai Health System"
+    },
+    "b": {
+      "openalex_id": "A5100380413",
+      "name": "Yan Li",
+      "orcid": "0000-0003-0849-1820",
+      "institution": "National Institutes of Health"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.0011,
+      "aWorks": 783,
+      "bWorks": 20,
+      "aField": "Social Sciences",
+      "bField": "Biochemistry, Genetics and Molecular Biology"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H079",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Jing Chen",
+    "a": {
+      "openalex_id": "A5011290020",
+      "name": "Jing Chen",
+      "orcid": "0000-0003-3127-8462",
+      "institution": "Sichuan University"
+    },
+    "b": {
+      "openalex_id": "A5100394802",
+      "name": "Jing Chen",
+      "orcid": "0000-0001-5540-0878",
+      "institution": "Sichuan University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.0033,
+      "aWorks": 32,
+      "bWorks": 81,
+      "aField": "Social Sciences",
+      "bField": "Biochemistry, Genetics and Molecular Biology"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H080",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Yang Liu",
+    "a": {
+      "openalex_id": "A5011039072",
+      "name": "Yang Liu",
+      "orcid": "0000-0001-5391-1332",
+      "institution": "Jishou University"
+    },
+    "b": {
+      "openalex_id": "A5100594602",
+      "name": "Yang Liu",
+      "orcid": "0009-0000-7877-1495",
+      "institution": "Jishou University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.0952,
+      "aWorks": 50,
+      "bWorks": 14,
+      "aField": "Social Sciences",
+      "bField": "Psychology"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H081",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Xin Zhao",
+    "a": {
+      "openalex_id": "A5101218262",
+      "name": "Xin Zhao",
+      "orcid": "0009-0007-2855-7897",
+      "institution": "Communication University of Shanxi"
+    },
+    "b": {
+      "openalex_id": "A5101737137",
+      "name": "Xin Zhao",
+      "orcid": "0000-0002-7234-5193",
+      "institution": "Shanxi Medical University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 4,
+      "bWorks": 81,
+      "aField": "Social Sciences",
+      "bField": "Medicine"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H082",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Hui Huang",
+    "a": {
+      "openalex_id": "A5100609554",
+      "name": "Hui Huang",
+      "orcid": "0000-0002-4175-3979",
+      "institution": "Jiangxi Provincial Children's Hospital"
+    },
+    "b": {
+      "openalex_id": "A5101803815",
+      "name": "Hui Huang",
+      "orcid": "0000-0003-1835-6657",
+      "institution": "Children's Hospital of Suzhou University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.0023,
+      "aWorks": 68,
+      "bWorks": 17,
+      "aField": "Biochemistry, Genetics and Molecular Biology",
+      "bField": "Medicine"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H083",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Yong Zhou",
+    "a": {
+      "openalex_id": "A5020200362",
+      "name": "Yong Zhou",
+      "orcid": "0000-0002-1662-9589",
+      "institution": "Sichuan Agricultural University"
+    },
+    "b": {
+      "openalex_id": "A5139094559",
+      "name": "Yong Zhou",
+      "orcid": "0009-0000-5331-5645",
+      "institution": "Sichuan Open University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 50,
+      "bWorks": 2,
+      "aField": "Biochemistry, Genetics and Molecular Biology",
+      "bField": "Computer Science"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H084",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Jian Wu",
+    "a": {
+      "openalex_id": "A5054951713",
+      "name": "Jian Wu",
+      "orcid": "0000-0002-1482-9827",
+      "institution": "Shanghai Maritime University"
+    },
+    "b": {
+      "openalex_id": "A5100633527",
+      "name": "Jian Wu",
+      "orcid": "0000-0003-2131-5581",
+      "institution": "Shanghai Changzheng Hospital"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 183,
+      "bWorks": 3,
+      "aField": "Decision Sciences",
+      "bField": "Medicine"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H085",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Xiaoyan Xu",
+    "a": {
+      "openalex_id": "A5130986140",
+      "name": "Xiaoyan Xu",
+      "orcid": "0009-0008-6850-4455",
+      "institution": "First Affiliated Hospital Zhejiang University"
+    },
+    "b": {
+      "openalex_id": "A5059777499",
+      "name": "Xiaoyan Xu",
+      "orcid": "0000-0001-5788-8184",
+      "institution": "Zhejiang University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 2,
+      "bWorks": 3,
+      "aField": "Medicine",
+      "bField": "Business, Management and Accounting"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H086",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Yun Zhang",
+    "a": {
+      "openalex_id": "A5100356784",
+      "name": "Yun Zhang",
+      "orcid": "0000-0001-9231-0142",
+      "institution": "University of New Brunswick"
+    },
+    "b": {
+      "openalex_id": "A5065007870",
+      "name": "Yun Zhang",
+      "orcid": "0000-0002-1358-6667",
+      "institution": "University of New Brunswick"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.0287,
+      "aWorks": 116,
+      "bWorks": 73,
+      "aField": "Computer Science",
+      "bField": "Medicine"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H087",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Lei Wang",
+    "a": {
+      "openalex_id": "A5049523028",
+      "name": "Lei Wang",
+      "orcid": "0000-0002-7163-3644",
+      "institution": "China West Normal University"
+    },
+    "b": {
+      "openalex_id": "A5100436054",
+      "name": "Lei Wang",
+      "orcid": "0000-0002-9971-6564",
+      "institution": "East China University of Science and Technology"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 519,
+      "bWorks": 14,
+      "aField": "Computer Science",
+      "bField": "Psychology"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H088",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Fang Liu",
+    "a": {
+      "openalex_id": "A5089710739",
+      "name": "Fang Liu",
+      "orcid": "0000-0001-5126-8881",
+      "institution": "Chongqing Normal University"
+    },
+    "b": {
+      "openalex_id": "A5029083290",
+      "name": "Fang Liu",
+      "orcid": "0000-0002-5983-7927",
+      "institution": "Chongqing Medical University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.005,
+      "aWorks": 561,
+      "bWorks": 2,
+      "aField": "Business, Management and Accounting",
+      "bField": "Nursing"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H089",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Min Li",
+    "a": {
+      "openalex_id": "A5100400712",
+      "name": "Min Li",
+      "orcid": "0000-0001-9013-2020",
+      "institution": "Qilu University of Technology"
+    },
+    "b": {
+      "openalex_id": "A5101816655",
+      "name": "Min Li",
+      "orcid": "0000-0003-0128-5143",
+      "institution": "Qilu University of Technology"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.0161,
+      "aWorks": 99,
+      "bWorks": 113,
+      "aField": "Social Sciences",
+      "bField": "Computer Science"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H090",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Qiang Zhang",
+    "a": {
+      "openalex_id": "A5100381927",
+      "name": "Qiang Zhang",
+      "orcid": "0000-0002-6504-9089",
+      "institution": "Wuhan University of Science and Technology"
+    },
+    "b": {
+      "openalex_id": "A5013074420",
+      "name": "Qiang Zhang",
+      "orcid": "0009-0001-1084-0252",
+      "institution": "Wuhan University of Science and Technology"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 73,
+      "bWorks": 2,
+      "aField": "Environmental Science",
+      "bField": "Decision Sciences"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H091",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Hong Chen",
+    "a": {
+      "openalex_id": "A5100420456",
+      "name": "Hong Chen",
+      "orcid": "0000-0003-0353-3622",
+      "institution": "Health Canada"
+    },
+    "b": {
+      "openalex_id": "A5100420392",
+      "name": "Hong Chen",
+      "orcid": "0000-0001-8354-3980",
+      "institution": "Jiangxi Maternal and Child Health Hospital"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 147,
+      "bWorks": 21,
+      "aField": "Environmental Science",
+      "bField": "Medicine"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H092",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Jing Wang",
+    "a": {
+      "openalex_id": "A5100378363",
+      "name": "Jing Wang",
+      "orcid": "0000-0001-7791-671X",
+      "institution": "University of New Hampshire"
+    },
+    "b": {
+      "openalex_id": "A5100378717",
+      "name": "Jing Wang",
+      "orcid": "0000-0003-4545-7680",
+      "institution": "University of New Hampshire"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.0168,
+      "aWorks": 221,
+      "bWorks": 34,
+      "aField": "Medicine",
+      "bField": "Social Sciences"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H093",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Yan Zhang",
+    "a": {
+      "openalex_id": "A5030335492",
+      "name": "Yan Zhang",
+      "orcid": "0000-0002-7915-0495",
+      "institution": "Capital Medical University"
+    },
+    "b": {
+      "openalex_id": "A5100456378",
+      "name": "Yan Zhang",
+      "orcid": "0000-0003-1634-4484",
+      "institution": "Capital Medical University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0.0139,
+      "aWorks": 1914,
+      "bWorks": 170,
+      "aField": "Social Sciences",
+      "bField": "Medicine"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H094",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Peng Liu",
+    "a": {
+      "openalex_id": "A5100346916",
+      "name": "Peng Liu",
+      "orcid": "0000-0003-4929-0531",
+      "institution": "Guangdong University Of Finances and Economics"
+    },
+    "b": {
+      "openalex_id": "A5101895222",
+      "name": "Peng Liu",
+      "orcid": "0000-0002-3880-1044",
+      "institution": "University of International Business and Economics"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 164,
+      "bWorks": 55,
+      "aField": "Social Sciences",
+      "bField": "Business, Management and Accounting"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H095",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Yu Chen",
+    "a": {
+      "openalex_id": "A5113940754",
+      "name": "Yu Chen",
+      "orcid": "0000-0002-9095-243X",
+      "institution": "Central University of Finance and Economics"
+    },
+    "b": {
+      "openalex_id": "A5101471401",
+      "name": "Yu Chen",
+      "orcid": "0000-0001-6223-5209",
+      "institution": "Central South University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 111,
+      "bWorks": 4,
+      "aField": "Computer Science",
+      "bField": "Medicine"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H096",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Wei Wang",
+    "a": {
+      "openalex_id": "A5023554150",
+      "name": "Wei Wang",
+      "orcid": "0000-0002-5118-7093",
+      "institution": "Shandong University"
+    },
+    "b": {
+      "openalex_id": "A5100391722",
+      "name": "Wei Wang",
+      "orcid": "0000-0001-7213-6300",
+      "institution": "Shandong University of Finance and Economics"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 153,
+      "bWorks": 17,
+      "aField": "Social Sciences",
+      "bField": "Economics, Econometrics and Finance"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H097",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Wei Wang",
+    "a": {
+      "openalex_id": "A5023554150",
+      "name": "Wei Wang",
+      "orcid": "0000-0002-5118-7093",
+      "institution": "Shandong University"
+    },
+    "b": {
+      "openalex_id": "A5122018759",
+      "name": "Wei Wang",
+      "orcid": "0009-0003-8806-4585",
+      "institution": "Shandong Vocational University of Foreign Affairs"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 153,
+      "bWorks": 2,
+      "aField": "Social Sciences",
+      "bField": "Arts and Humanities"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H098",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Wei Wang",
+    "a": {
+      "openalex_id": "A5023554150",
+      "name": "Wei Wang",
+      "orcid": "0000-0002-5118-7093",
+      "institution": "Shandong University"
+    },
+    "b": {
+      "openalex_id": "A5035201875",
+      "name": "Wei Wang",
+      "orcid": "0000-0002-0059-8888",
+      "institution": "Shandong University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 153,
+      "bWorks": 1,
+      "aField": "Social Sciences",
+      "bField": "Economics, Econometrics and Finance"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H099",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Wei Wang",
+    "a": {
+      "openalex_id": "A5023554150",
+      "name": "Wei Wang",
+      "orcid": "0000-0002-5118-7093",
+      "institution": "Shandong University"
+    },
+    "b": {
+      "openalex_id": "A5114734369",
+      "name": "Wei Wang",
+      "orcid": "0000-0002-2258-8330",
+      "institution": "Shandong University"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 153,
+      "bWorks": 87,
+      "aField": "Social Sciences",
+      "bField": "Computer Science"
+    },
+    "challenge": true
+  },
+  {
+    "pair_id": "H100",
+    "stratum": "nonhep_same_name_diff_orcid_same_inst_diff_field",
+    "name": "Wei Wang",
+    "a": {
+      "openalex_id": "A5069763141",
+      "name": "Wei Wang",
+      "orcid": "0009-0006-2534-2578",
+      "institution": "Shandong University"
+    },
+    "b": {
+      "openalex_id": "A5100391722",
+      "name": "Wei Wang",
+      "orcid": "0000-0001-7213-6300",
+      "institution": "Shandong University of Finance and Economics"
+    },
+    "signals": {
+      "sharedWorks": 0,
+      "sharedCoauthors": 0
+    },
+    "features": {
+      "sharedTitles": 0,
+      "coauthorJaccard": 0,
+      "aWorks": 3447,
+      "bWorks": 17,
+      "aField": "Social Sciences",
+      "bField": "Economics, Econometrics and Finance"
+    },
+    "challenge": true
+  }
+]

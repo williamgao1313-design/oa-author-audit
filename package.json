@@ -1,0 +1,22 @@
+{
+  "name": "oa-author-audit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ORCID-first audit policy for OpenAlex author profile pairs",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "tsx tests/identityPolicy.test.ts",
+    "typecheck": "tsc --noEmit",
+    "audit": "tsx scripts/audit.ts",
+    "score": "tsx scripts/score.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2"
+  }
+}
